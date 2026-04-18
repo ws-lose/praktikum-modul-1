@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabel</title>
+    <style>
+        *, html, body {
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            max-width: 100%;
+            height: 10vh;
+            background-color: blue;
+            color: white;
+        }
+        .judul{
+            position: relative;
+            top: 15px;
+            left: 20px;
+        }
+        nav,a{
+            display: flex;
+            justify-content: flex-end;
+            padding: 0 40px;
+            gap: 30px;
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+        }
+        a:hover{
+            color: rgb(233, 233, 233);
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1 class="judul">Portofolio</h1>
+        <nav>
+            <a href="/index.html">Home</a>
+            <a href="/prak1 heading/prak1_heading.html">Profile</a>
+            <a href="/prak3 tabel/prak3 tabel.html">Portofolio</a>
+        </nav>
+    </header>
+    <div class="container" align="center" >
+        <h1>Daftar Barang</h1>
+        <table border="1" cellspacing="0" width="480px" height="300px">
+        <tr>
+            <th>Kode Produk</th>
+            <th>Nama Produk</th>
+            <th>Harga</th>
+            <th>Gambar</th>
+        </tr>
+        <tr>
+            <td>Kp001</td>
+            <td>Kipas Angin</td>
+            <td>120.000.00</td>
+            <td>
+                <img src="/prak3 tabel/kipas angin.png" width="144" height="180"/>
+            </td>
+        </tr>
+        <tr>
+            <td>Kp002</td>
+            <td>Lemari Es</td>
+            <td>1.200.000.00</td>
+            <td>
+                <img src="/prak3 tabel/kulkas.png" width="144" height="180"/>
+            </td>
+        </tr>
+        <tr>
+            <td>Kp003</td>
+            <td>Mesin Cuci</td>
+            <td>1.500.000.00</td>
+            <td>
+                <img src="/prak3 tabel/mesin cuci.png" width="144" height="180"/>
+            </td>
+        </tr>
+        </table>
+        <br>
+        <h2>Tabel dengan rowspan dan colspan</h2>
+        <!-- Tabel 1 -->
+         <caption >Tabel no 1</caption>
+        <table border="1" cellspacing="0" width="480px" height="300px" >
+            <tr>
+                <th></th>
+                <th colspan="2"></th>
+                <!-- <th></th> -->
+            </tr>
+            <tr>
+                <td rowspan="2"></td>
+                <td></td>
+                <td ></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <!-- <td ></td> -->
+            </tr>
+        </table>
+        <!-- Tabel 2 -->
+            <caption>Tabel no 2</caption>
+        <table border="1" cellspacing="0" width="480px" height="300px">
+            <tr>
+                <th></th>
+                <th></th>
+                <th rowspan="3"></th>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <!-- <td ></td> -->
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <!-- <td></td> -->
+            </tr>
+        </table>
+        <!-- Tabel 3 -->
+            <caption>Tabel no 3</caption>
+        <table border="1" cellspacing="0" width="480px" height="300px">
+            <tr>
+                <th></th>
+                <th></th>
+                <th></th>
+            </tr>
+            <tr>
+                <td colspan="3"></td>
+                <!-- <td></td>
+                <td></td> -->
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+        <!-- Tabel 4 -->
+            <caption>Tabel no 4</caption>
+        <table border="1" cellspacing="0" width="480px" height="300px">
+            <tr>
+                <th></th>
+                <th></th>
+                <th></th>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td ></td>
+            </tr>
+            <tr>
+                <td colspan="3"></td>
+                <!-- <td></td> -->
+                <!-- <td></td> -->
+            </tr>
+        </table>
+        <!-- Tabel 5 -->
+            <caption>Tabel no 5</caption>
+        <table border="1" cellspacing="0" cellpadding="0"width="480px" height="300px" >
+            <tr>
+                <th rowspan="2"></th>
+                <th rowspan="3"></th>
+                <th></th>
+            </tr>
+            <tr>
+                <td rowspan="2"></td>
+                <!-- <td border="0"></td> -->
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <!-- <td></td>
+                <td></td> -->
+            </tr>
+        </table> 
+    </div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 1 Heading</title>
+    <style>
+        *, html, body {
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            max-width: 100%;
+            height: 10vh;
+            background-color: blue;
+            color: white;
+        }
+        .judul{
+            position: relative;
+            top: 15px;
+            left: 20px;
+        }
+        nav,a{
+            display: flex;
+            justify-content: flex-end;
+            padding: 0 40px;
+            gap: 30px;
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+        }
+        a:hover{
+            color: rgb(233, 233, 233);
+        }
+        .back{
+            display: inline-block;
+            margin-left: 20px;
+            margin-top: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .biodata{
+            /* border: 2px inset black; */
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            width: 800px;
+            height: 550px;
+            margin: 20px 20px 40px 20px;
+            padding: 20px 20px 20px 20px;
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+        }
+        .profile-container {
+            display: flex;
+            font-size: 24px;
+        }
+        .heading-daftar{
+            /* border: 2px solid black; */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30px;
+        }
+        img:hover{
+            transform: scale(1.03);
+            transition: all 0.3s ease-in-out;
+        }
+        footer {
+            max-width: 100%;
+            height: 30px;
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1 class="judul">Profile</h1>
+        <nav>
+            <a href="/index.html">Home</a>
+            <a href="/prak1 heading/prak1_heading.html">Profile</a>
+            <a href="/prak3 tabel/prak3 tabel.html">Portofolio</a>
+        </nav>
+    </header>
+    <div class="profile-container">
+        <img src="IMG-20251207-WA0022.jpg" style="width: 450px; height: 600px; margin: 20px 30px 40px 30px; border-radius: 50px;"/>
+        <div class="biodata">
+            <p>Nama : Mohamad Zainal Arifin</p>
+            <p>Alamat : Semare</p>
+            <p>Jenis Kelamin : Laki-Laki</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat corrupti ad voluptatibus nulla amet modi in veritatis facilis sequi error reprehenderit doloribus dolorem iure accusamus fugit, nisi perferendis, soluta sint!</p>
+        <div class="heading-daftar">
+            <h1>Heading 1</h1>
+            <h2>Heading 2</h2>
+            <h3>Heading 3</h3>
+            <h4>Heading 4</h4>
+            <h5>Heading 5</h5>
+            <h6>Heading 6</h6>
+        </div>
+        </div>
+    </div>
+    <!-- ini adalah footer -->
+    <footer class="footer">
+        <p>Copyright@Arifin 2026</p>
+    </footer>
+</body>
+</html>
